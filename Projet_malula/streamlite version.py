@@ -29,7 +29,7 @@ def main():
 
 def show_biographie():
     markdown("# Biographie")
-    image("cardinal.jpg", caption="Cardinal Malula")
+    image("Projet_malula/cardinal.jpg", caption="Cardinal Malula")
 
     write ("""  Né à Léopoldville le 17 décembre 1917, Joseph-Albert Malula est l'un des cardinaux les plus importants de l'histoire moderne de l'Église catholique en Afrique noire. Il est considéré comme l’un des fondateurs des Églises d’Afrique et une figure de la patristique africaine, l’« émule des saints Athanase, des Cyprien et des Augustin », «le père du rite zaïrois ou le pionnier par excellence de l’africanisation de l’Église sur le continent noir ».[réf. nécessaire] Cette considération dont fait l’objet Joseph Malula est partagée par exemple par Zoa du Cameroun qui le qualifie comme « l’un des plus grands de ceux que ce siècle aura produit sur notre continent africain »[réf. nécessaire], ou par Laurent Monsengwo du Congo qui estime qu’il est « un géant de l’histoire du Zaïre et de l’Afrique »[réf. nécessaire] . 
                 
@@ -211,17 +211,17 @@ Et pour remercier l'école Complexe Scolaire Cardinal Malula ainsi que tous les 
 
 def show_image ():
     markdown ("# <u>Image</u>", unsafe_allow_html=True)
-    image("Ecole.jpg", caption="Cardinal Malula")
-    image("Science.jpg", caption="Science", width=400)
-    image("Science1.jpg", caption="Journé scientifique", width=400)
+    image("Projet_malula/Ecole.jpg", caption="Cardinal Malula")
+    image("Projet_malula/Science.jpg", caption="Science", width=400)
+    image("Projet_malula/Science1.jpg", caption="Journé scientifique", width=400)
 
 def show_citation ():
     markdown ("# <u>Citation</u>", unsafe_allow_html=True)
-    image ("citation1.jpg", caption= "Citation Malula", width= 400)
-    image ("citation2.jpg", caption= "Citation Malula", width= 400)
-    image ("citation3.jpg", caption="Citation Malula", width= 400)
-    image ("citation4.jpg", caption= "Citation Malula", width= 400)
-    image ("citation5.jpg", caption="Citation Malula", width= 400)
+    image ("Projet_malula/citation1.jpg", caption= "Citation Malula", width= 400)
+    image ("Projet_malula/citation2.jpg", caption= "Citation Malula", width= 400)
+    image ("Projet_malula/citation3.jpg", caption="Citation Malula", width= 400)
+    image ("Projet_malula/citation4.jpg", caption= "Citation Malula", width= 400)
+    image ("Projet_malula/citation5.jpg", caption="Citation Malula", width= 400)
 
 
 def show_professeur ():
@@ -235,7 +235,7 @@ Vos enseignements, vos conseils et vos efforts resterons gravés dans nos éspri
 j'aimerais également adresser mes remerciements particuliers aux professeur : """)
         #image du prof medard après le titre
         markdown ("## 1. <u>MEDARD MAMBA</u>", unsafe_allow_html=True)
-        image("Medard.jpg", caption="Professeur medard", width=400)
+        image("Projet_malula/Medard.jpg", caption="Professeur medard", width=400)
 
         write ("""Merci pour votre patience et pour votre grande implication dans notre formation. Vous nous avez toujoursw dit: << Le plus important n'est pas de retenir, mais de comprendre et d'appliquer ce que vous apprenez.        
 Ces paroles ont profondement marqué mon esprit. vous avez ouvert ma vision et m'avez permis d'atteindre ce niveau de compréhension et d'intelligence. je ne suis ni un génie ni un surdoué, mais je n'ai et n'aurait jamais honte de dire haut et fort que j'ai été votre élève.
@@ -245,7 +245,7 @@ Merci infiniment, professeur. Je vous aime énormément 💖 et je montrerai vot
 
         #Decription du prof bima
         markdown ("## 2. <u>Bima </u>", unsafe_allow_html=True)
-        image("Bima.jpg", caption="Prof Bima", width=400)
+        image("Projet_malula/Bima.jpg", caption="Prof Bima", width=400)
 
         write ("""Merci, professeur, pour votre enseignement qui était souvent surprenant. Vous nous avez appris beaucoup de choses et vous nous avez appris beaucoup de choses et vous nous avez permis permis de réaliser des éxperiences pratiques que nous n'aurions probablément jamais pu faire si ce n'était pas grâce à votre gentillesse.
 Vous m'avez aussi permis à m'adapter à plusieurs sortes de conditions et à m'habituer à la pression... surtout celle des intérrogations 🥲. Pour tout cela, je vous remercie sincèrement pour tout ce que vous avez fait pour nous.
@@ -254,7 +254,7 @@ Je n'éxprime pas très souvent ma gratitude, mais aujourd'hui je tiens vraiment
 
         #Description du prof zachari
         markdown ("## 3. <u>DIEUDONNE KALONJI</u>", unsafe_allow_html=True)
-        image("Kalonji.jpg", caption="Prof Zachari", width=400)
+        image("Projet_malula/Kalonji.jpg", caption="Prof Zachari", width=400)
 
         write (""" Merci à vous également, professeur, pour votre patience, votre génerosité et votre empathie. vous m'avez aidé à avoir plus confiance en moi lorsque j'étais encore jeune, et vous m'avez permis d'apprendre à affronter le public.
 Vous m'avez aussi permis de faire des jugements sans être influencé par la préssion extérieure. Lorsque vous me désigniez pour donner une cotation aux travaux de groupe et éxpliquer la raison de chaque note que je donnais. cela m'a permis de développer mon esprit critique.
@@ -277,7 +277,7 @@ Grâce à vous, la chimie n'est plus simplement une matière , mais une véritab
 
         #image du prof alain kha
         markdown ("## 1. <u>Alain KHA </u>", unsafe_allow_html=True)
-        image("Alain kha.jpg", caption="Prof Alain KHA", width=400)
+        image("Projet_malula/Alain kha.jpg", caption="Prof Alain KHA", width=400)
 
         write ("""Merci beaucoup, professeur, pour m’avoir formé et accompagné tout au long de mon apprentissage.
 Vous m’avez appris à réfléchir autrement : à ne pas me focaliser uniquement sur les formules, mais à utiliser la logique pour comprendre en profondeur. Grâce à vous, j’ai développé une nouvelle manière de penser, plus claire, plus structurée et plus efficace.
@@ -288,7 +288,7 @@ Je vous remercie sincèrement pour tout ce que vous m’avez transmis. Votre ens
 
         #image du prof kenze kenze
         markdown ("## 2. <u>John KenzeKenze </u>", unsafe_allow_html=True)
-        image("Kenzekenze.jpg", caption="Prof John", width=400)
+        image("Projet_malula/Kenzekenze.jpg", caption="Prof John", width=400)
 
 
         write ("""Merci beaucoup, professeur, pour tous les efforts que vous avez fournis pour nous transmettre votre savoir. Vous m’avez inculqué des bases solides en chimie, qui me permettent aujourd’hui de mieux comprendre et progresser. Sans ces fondations, il m’aurait été difficile d’aller plus loin.
@@ -310,14 +310,14 @@ Merci également au prof : """)
         #image du prof charle luc
 
         markdown("## 1. <u>Charle luc</u>", unsafe_allow_html=True)
-        image("Charle luc.jpg", caption="Prof Charle luc", width=400)
+        image("Projet_malula/Charle luc.jpg", caption="Prof Charle luc", width=400)
 
         write ("""Merci beaucoup, professeur, pour m’avoir donné le goût des mathématiques. Grâce à vous, cette matière est devenue une véritable passion pour moi. Vous avez éveillé en moi l’envie de comprendre, de chercher et de toujours me développer dans ce domaine.
 Votre manière d’enseigner m’a marqué, et cette passion que vous avez semée en moi continuera de grandir. Merci sincèrement pour tout ce que vous m’avez apporté. 💖
  """)
         #Image du prof kavila
         markdown("## 2. <u>Kavila</u>", unsafe_allow_html=True)
-        image("Kavila.jpg", caption="Prof Kavila", width=400)
+        image("Projet_malula/Kavila.jpg", caption="Prof Kavila", width=400)
 
         write ("""Merci beaucoup, professeur, pour m’avoir donné le goût des mathématiques. Grâce à vous, cette matière est devenue une véritable passion pour moi. Vous avez éveillé en moi l’envie de comprendre, de chercher et de toujours me développer dans ce domaine.
 Votre manière d’enseigner m’a marqué, et cette passion que vous avez semée en moi continuera de grandir. Merci sincèrement pour tout ce que vous m’avez apporté.
@@ -325,7 +325,7 @@ Votre manière d’enseigner m’a marqué, et cette passion que vous avez semé
 
         #Image du prof idoy
         markdown("## 3. <u>Idoy </u>", unsafe_allow_html=True)
-        image("Idoy.jpg", caption="Prof Idoy", width=400)
+        image("Projet_malula/Idoy.jpg", caption="Prof Idoy", width=400)
 
         write ("""Merci beaucoup, professeur, pour tout ce que vous m’avez transmis. Vous m’avez permis de découvrir plusieurs facettes des mathématiques. Grâce à vous, j’ai compris qu’il ne faut pas seulement se concentrer sur les formules, mais surtout suivre une logique mathématique claire et réfléchie.
 Votre enseignement m’a aidé à développer ma manière de penser et à mieux comprendre en profondeur. Merci sincèrement pour tout ce que vous avez fait pour moi.
@@ -333,7 +333,7 @@ Votre enseignement m’a aidé à développer ma manière de penser et à mieux 
 
         #image du prof jean bapptiste
         markdown ("## 4. <u>Jean baptiste </u>", unsafe_allow_html=True )
-        image("Jean baptiste.jpg", caption="Madame Maguy", width=400)
+        image("Projet_malula/Jean baptiste.jpg", caption="Madame Maguy", width=400)
 
         write ("""Merci beaucoup professeur, pour tout ce que vous m'avez appris. Vous m'avez permis d'élargir ma vision des mathématiques. Grâce à vous, j'ai compris que même les problèmes les plus longs et les plus complexes ont souvent une résolution simple, à condition de bien réflechir et d'adopter la bonne approche.
 Votre enseignement m'a appris à ne pas me laisser impressionner par la difficulté, mais  à chercher avec calme et logique.
@@ -350,13 +350,13 @@ Merci egaelement au prof : """)
 
         #image de jule chrisst
         markdown("## 1. <u>Gilchrist </u>", unsafe_allow_html=True)
-        image("Gilchrist.jpg", caption="prof Gilchrist", width=400)
+        image("Projet_malula/Gilchrist.jpg", caption="prof Gilchrist", width=400)
         write ("""Merci beaucoup, professeur, pour m’avoir transmis une compréhension solide des bases de l’informatique.💖
 Grâce à vous, j’ai pu construire des fondations claires qui me permettent aujourd’hui de mieux comprendre et progresser dans ce domaine. Votre enseignement a été essentiel dans mon parcours, et je vous en suis sincèrement reconnaissant
  """)
         #image maguy
         markdown("## 2. <u>Maguy </u>", unsafe_allow_html=True)
-        image("Maguy.jpg", caption="Madame Maguy", width=400)
+        image("Projet_malula/Maguy.jpg", caption="Madame Maguy", width=400)
 
         write ("""Merci beaucoup, Madame, pour m’avoir donné le goût de la programmation. Grâce à vous, j’ai trouvé le courage de me lancer et de croire en mes capacités. Vous m’avez encouragé à passer à l’action, et cela m’a permis de créer, par moi-même, l’application « Découvrir le Cardinal Malula ».
 Votre impact a été déterminant dans mon parcours, et je vous remercie sincèrement pour tout ❤️.
@@ -371,7 +371,7 @@ J'aimerais également rémercier le prof : """)
 
         #image du prof olaf
         markdown ("## 1. <u>Olaf </u>", unsafe_allow_html=True)
-        image("Olaf.jpg", caption="Citation Malula", width=400)
+        image("Projet_malula/Olaf.jpg", caption="Citation Malula", width=400)
 
         write ("""Merci beaucoup, professeur, pour votre patience et votre bienveillance envers nous. Vous avez toujours su nous encourager malgré nos échecs, sans jamais nous décourager. Vos paroles et vos conseils nous ont aidés à garder confiance et à continuer à avancer, même dans les moments difficiles.
 Merci pour votre présence, vos encouragements constants et tout ce que vous avez fait pour nous guider. Je vous en suis sincèrement reconnaissant ❤️.
@@ -389,14 +389,14 @@ J'aimerais également remercier particulièrement le professeur : """)
 
         #image Alain mulili
         markdown("## 1. <u>Alain Mulili </u>", unsafe_allow_html=True)
-        image("Mulili.jpg", caption="Prof Mulili", width=400)
+        image("Projet_malula/Mulili.jpg", caption="Prof Mulili", width=400)
 
         write ("""Merci beaucoup, professeur, pour votre dévouement et votre engagement dans votre enseignement. Vous avez toujours su mettre la classe à l’aise, ce qui rendait vos cours agréables et accessibles. Votre patience nous a permis de progresser sans crainte et de mieux comprendre.
 Je vous remercie sincèrement pour tout ce que vous avez fait pour nous.❤️
  """)
         #image arsene
         markdown("## 2. <u>Arsène </u>", unsafe_allow_html=True)
-        image("Arsene.jpg", caption="Prof Arsene", width=400)
+        image("Projet_malula/Arsene.jpg", caption="Prof Arsene", width=400)
 
         write ("""Merci beaucoup, professeur, pour votre dévouement à votre métier. Grâce à vous, j’ai compris l’importance du respect, non seulement dans le cadre scolaire, mais aussi dans la vie de tous les jours. 
 Votre enseignement va bien au-delà des cours, et je vous en suis sincèrement reconnaissant. 💖 
@@ -406,7 +406,7 @@ Votre enseignement va bien au-delà des cours, et je vous en suis sincèrement r
 
         #image ilalakoy
         markdown("## 1. <u>Ilalakoy </u>", unsafe_allow_html=True)
-        image("Ilalakoy.jpg", caption="Prof Ilalakoy", width=400)
+        image("Projet_malula/Ilalakoy.jpg", caption="Prof Ilalakoy", width=400)
 
         write ("""Merci beaucoup, professeur, pour la clarté de vos explications. Grâce à vous, j’ai pu comprendre plus facilement les cours d’anglais et progresser avec plus de confiance. 
 Votre manière d’enseigner m’a beaucoup aidé, Vous m'avez permis de comprendre les bases de l’anglais.
@@ -420,7 +420,7 @@ je vous en remercie sincèrement. ✨ """)
         markdown ("# <u>Philosophie</u>", unsafe_allow_html=True)
         #image du prof mwaba
         write ("## <u>Bienvenu Waba</u>", unsafe_allow_html=True)
-        image("Waba.jpg", caption="Prof Waba", width=400)
+        image("Projet_malula/Waba.jpg", caption="Prof Waba", width=400)
 
         write ("""Merci beaucoup, professeur, pour tout ce que vous m’avez apporté à travers vos enseignements en philosophie. Grâce à vous, j’ai appris à ouvrir ma réflexion, à penser avec les idées des autres sans jamais me perdre, et à garder un esprit critique. Vous m’avez montré l’importance de réfléchir en profondeur et de maintenir une réflexion intellectuelle constante lorsque cela est nécessaire.
 Votre enseignement m’a aidé à mieux comprendre le monde, mais aussi à mieux me comprendre moi-même. Cette capacité de réflexion que vous avez développée en moi restera un véritable atout dans ma vie.
